@@ -267,6 +267,54 @@
     ],
     "products":[
         {
+            "title": "notion-blog",
+            "vendor": "Github",
+            "description": "An Astro blog starter for the happily lazy: keep writing in Notion and let the build turn it into a fast static site. No Notion? Plain Markdown works too.",
+            "cover_photo": "https://storage.googleapis.com/dev-portal-bucket/0ghpem4j1dxdort4lutwkuu5qwe73tab00zcjz.webp",
+            "images": [
+                {
+                    "src": "https://storage.googleapis.com/dev-portal-bucket/0ghpem4j1dxdort4lutwkuu5qwe73tab00zcjz.webp",
+                    "alt": "notion-blog"
+                }
+            ],
+            "price": {
+                "amount": 0,
+                "currency": "USD"
+            },
+            "variants": [
+                {
+                    "id": "noblog-starter",
+                    "title": "noblog-starter",
+                    "price": {
+                        "amount": 0,
+                        "currency": "USD"
+                    },
+                    "available": true
+                }
+            ],
+            "tags": [
+                "Astro"
+            ],
+            "get_started_url": "https://github.com/humbornjo/noblog-starter",
+            "live_demo_url": "https://humbornjo.github.io/noblog-starter",
+            "page_source": 1,
+            "collectionHandles": [
+                "Blog",
+                "Docs",
+                "E-commerce",
+                "Landing Page",
+                "Minimal",
+                "Official",
+                "Other",
+                "Portfolio"
+            ],
+            "detail_page_url": "https://astro.build/themes/details/notion-blog/",
+            "download": "/download/noblog-starter",
+            "spec": "",
+            "handle": "noblog-starter",
+            "id": "noblog-starter"
+        },
+        {
             "title": "Astara",
             "vendor": "Github",
             "description": "A premium, multi-purpose Astro theme featuring 5 distinct, interactive industry templates. Built with React and Tailwind CSS.",
@@ -343,7 +391,7 @@
             "tags": [
                 "Astro"
             ],
-            "get_started_url": "https://github.com/withastro/astro",
+            "get_started_url": "https://github.com/ondelva/astro-theme-gloss",
             "live_demo_url": "https://gloss-free.ondelva.com",
             "page_source": 1,
             "collectionHandles": [
@@ -384,7 +432,7 @@
             "tags": [
                 "Astro"
             ],
-            "get_started_url": "https://github.com/withastro/astro",
+            "get_started_url": "https://github.com/pithos-day/blog-hishaku",
             "live_demo_url": "https://hishaku.pithos.day/",
             "page_source": 1,
             "collectionHandles": [
@@ -425,7 +473,7 @@
             "tags": [
                 "Astro"
             ],
-            "get_started_url": "https://github.com/withastro/astro",
+            "get_started_url": "https://github.com/iceforYuri/TowardsLight",
             "live_demo_url": "https://towardslight.vercel.app/",
             "page_source": 1,
             "collectionHandles": [
@@ -466,7 +514,7 @@
             "tags": [
                 "Astro"
             ],
-            "get_started_url": "https://github.com/withastro/astro",
+            "get_started_url": "https://github.com/xocothemes/payday",
             "live_demo_url": "https://payday.xocoweb.workers.dev/",
             "page_source": 1,
             "collectionHandles": [
@@ -507,7 +555,7 @@
             "tags": [
                 "Astro"
             ],
-            "get_started_url": "https://github.com/withastro/astro",
+            "get_started_url": "https://github.com/CloudCannon/stratus-astro-documentation-template",
             "live_demo_url": "https://glamorous-boar.cloudvent.net/",
             "page_source": 1,
             "collectionHandles": [
@@ -589,7 +637,7 @@
             "tags": [
                 "Astro"
             ],
-            "get_started_url": "https://github.com/withastro/astro",
+            "get_started_url": "https://github.com/nviewsweb/astrowebtheme-free",
             "live_demo_url": "https://free.astrowebtheme.com/",
             "page_source": 1,
             "collectionHandles": [
@@ -630,7 +678,7 @@
             "tags": [
                 "Astro"
             ],
-            "get_started_url": "https://github.com/withastro/astro",
+            "get_started_url": "https://github.com/ondelva/astro-theme-tearsheet",
             "live_demo_url": "https://tearsheet-free.ondelva.com",
             "page_source": 1,
             "collectionHandles": [
@@ -712,7 +760,7 @@
             "tags": [
                 "Astro"
             ],
-            "get_started_url": "https://github.com/withastro/astro",
+            "get_started_url": "https://github.com/nicomiguelino/astro-seasons",
             "live_demo_url": "https://nicomiguelino.github.io/astro-seasons/",
             "page_source": 1,
             "collectionHandles": [
@@ -753,7 +801,7 @@
             "tags": [
                 "Astro"
             ],
-            "get_started_url": "https://github.com/withastro/astro",
+            "get_started_url": "https://github.com/kokitree/Inkline.git",
             "live_demo_url": "https://inkline.kokitree.com/",
             "page_source": 1,
             "collectionHandles": [
@@ -917,7 +965,7 @@
             "tags": [
                 "Astro"
             ],
-            "get_started_url": "https://github.com/withastro/astro",
+            "get_started_url": "https://github.com/God-2077/astro-daybook",
             "live_demo_url": "https://daybook.demo.ksable.top/",
             "page_source": 1,
             "collectionHandles": [
@@ -931,7 +979,7 @@
         },
         {
             "title": "The Navigator",
-            "vendor": "Gitlab",
+            "vendor": "Github & Gitlab",
             "description": "Zero-SSR Astro 7.4 & Tailwind CSS v4 personal engineering theme, Living CV, technical blog, operational log, and smart-flex photo galleryâwith an optional multi-region AWS S3 MRAP & CloudFront Terraform stack.",
             "cover_photo": "https://storage.googleapis.com/dev-portal-bucket/ul8brmce4zyqbzzzj84nz1iu94rfwzyzox97wu.webp",
             "images": [
@@ -1000,7 +1048,7 @@
             "tags": [
                 "Astro"
             ],
-            "get_started_url": "https://github.com/withastro/astro",
+            "get_started_url": "https://github.com/riviera-themes/riviera-villa-lite",
             "live_demo_url": "https://villa-lite.ariasolutions.fr",
             "page_source": 1,
             "collectionHandles": [
